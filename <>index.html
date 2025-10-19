@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Bird Game</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html, body {
+            height: 100%;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container">
+        <div id="score">0</div>
+        <div id="app-wrapper">
+        <div id="task-bar">
+            <span>Score: <span id="current-score" class="score-value">0</span></span>
+            <span>High Score: <span id="high-score" class="score-value">0</span></span>
+        </div>
+        <div class="cloud cloud-moving cloud-1"></div>
+        <div class="cloud cloud-moving cloud-2"></div>
+        <div class="cloud cloud-moving cloud-3"></div>
+        <div class="cloud cloud-moving cloud-4"></div>
+        <div class="cloud-fixed cloud-fixed-1"></div>
+        <div class="cloud-fixed cloud-fixed-2"></div>
+        <div class="cloud-fixed cloud-fixed-3"></div>
+        <div id="bird"></div>
+        <div class="pipe pipe-top" style="height: 200px; top: 0px; left: 200px;"></div>
+        <div class="pipe pipe-bottom" style="height: 200px; top: 400px; left: 200px;"></div>
+     </div>
+     <script src="./script.js"></script>
+</body>
+</html>
